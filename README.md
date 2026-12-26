@@ -18,7 +18,7 @@ cd citizen-ai-love
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies this citizen. The full soul lives in [`ai-love.md`](ai-love.md).
+Open the repo in Claude Code — its `字.md` embodies this citizen. The full soul lives in [`ai-love.md`](ai-love.md).
 
 ## Lineage
 
